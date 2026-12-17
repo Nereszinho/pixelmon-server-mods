@@ -1,0 +1,58 @@
+{
+    "serverName":  "Servidor Pixelmon 1.21.1",
+    "minecraftVersion":  "1.21.1",
+    "neoforgeVersion":  "21.1.268",
+    "serverIp":  "3.16.149.59",
+    "serverPort":  25565,
+    "autoJoin":  true,
+    "mods":  [
+                 {
+                     "fileName":  "ironchest-1.21-neoforge-16.0.7.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/ironchest-1.21-neoforge-16.0.7.jar",
+                     "sha256":  "dae66a38a33c2adac6ca0b7a4fbf4b365ba37a6a1f7a10961028617965c1fcaf",
+                     "sizeBytes":  305975
+                 },
+                 {
+                     "fileName":  "ironfurnaces-neoforge-1.21.1-4.3.2.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/ironfurnaces-neoforge-1.21.1-4.3.2.jar",
+                     "sha256":  "97c0d7c323fda4aa852fdce69bf1250a40323bb9d34ef6c87790e07334d1c2de",
+                     "sizeBytes":  576866
+                 },
+                 {
+                     "fileName":  "jei-1.21.1-neoforge-19.76.1.484.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/jei-1.21.1-neoforge-19.76.1.484.jar",
+                     "sha256":  "792672a26e6f301916d2e234ca90311a3d9bc4ca2681fb2e4b967b07a97f0554",
+                     "sizeBytes":  7104181
+                 },
+                 {
+                     "fileName":  "journeymap-neoforge-1.21.1-6.0.11.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/journeymap-neoforge-1.21.1-6.0.11.jar",
+                     "sha256":  "4dcafef3a117c7d6a2580e4f9e774241b6a6ba83ec814b1aac3a52130b669eb2",
+                     "sizeBytes":  4343288
+                 },
+                 {
+                     "fileName":  "mezz_config-1.21.1-neoforge-0.7.4-standalone.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/mezz_config-1.21.1-neoforge-0.7.4-standalone.jar",
+                     "sha256":  "3c687ff594a02ea9b3231168e5c388ea1c4a382c7fd4bcfaee292281b30331c8",
+                     "sizeBytes":  347845
+                 },
+                 {
+                     "fileName":  "NaturesCompass-1.21.1-3.4.0-neoforge.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/NaturesCompass-1.21.1-3.4.0-neoforge.jar",
+                     "sha256":  "0e249ac11b2f916c5570d9679e188da652fa5664ba9cdb7be5dc9ff69497539c",
+                     "sizeBytes":  224657
+                 },
+                 {
+                     "fileName":  "Pixelmon-1.21.1-9.4.4-universal.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/Pixelmon-1.21.1-9.4.4-universal.jar",
+                     "sha256":  "eef6d22c06b4f274b4fd77ca748ff668d8f29de07fa7bae73fd0634993533707",
+                     "sizeBytes":  401010754
+                 },
+                 {
+                     "fileName":  "worldedit-mod-7.3.8.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/worldedit-mod-7.3.8.jar",
+                     "sha256":  "5e7752c97876d87411e3760bcc573cc431f43c453722e6959fa7fe54db1b01ca",
+                     "sizeBytes":  6222854
+                 }
+             ]
+}
