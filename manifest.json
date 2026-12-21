@@ -1,5 +1,5 @@
 {
-    "serverName":  "Servidor Pixelmon 1.21.1",
+    "serverName":  "Servidor Cobblemon 1.21.1",
     "minecraftVersion":  "1.21.1",
     "neoforgeVersion":  "21.1.268",
     "serverIp":  "3.16.149.59",
@@ -7,34 +7,706 @@
     "autoJoin":  true,
     "mods":  [
                  {
+                     "fileName":  "0Pack2Reload-NeoForge-1.21.1-1.0.1.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/0Pack2Reload-NeoForge-1.21.1-1.0.1.jar",
+                     "sha256":  "a0c5e1558db5c5bab7547cfe68f75b84ddaad3abcbe7b6a0eb72238e61ff610d",
+                     "sizeBytes":  5561
+                 },
+                 {
+                     "fileName":  "acceleratedrecoiling-21.1.13-alpha.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/acceleratedrecoiling-21.1.13-alpha.jar",
+                     "sha256":  "dff0491700bbf01a42bb73c7efadb54a5cf7fd55c66f42e33dc2d6e5c9b898e8",
+                     "sizeBytes":  877907
+                 },
+                 {
+                     "fileName":  "acceleratedrendering-1.0.17-1.21.1-alpha.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/acceleratedrendering-1.0.17-1.21.1-alpha.jar",
+                     "sha256":  "37af73b3cd3c55198a7c98d7df45df599c1fa186b8ca996eab12a2c5ca163d7d",
+                     "sizeBytes":  695165
+                 },
+                 {
+                     "fileName":  "accessories_compat_layer-neoforge-0.1.13+1.21.1.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/accessories_compat_layer-neoforge-0.1.13%2B1.21.1.jar",
+                     "sha256":  "837a2c80a7b481d9ba44770cdec2d8d41f0e0900497e5338bcf4c6f048fb9f1e",
+                     "sizeBytes":  405559
+                 },
+                 {
+                     "fileName":  "accessories-neoforge-1.1.0-beta.54+1.21.1.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/accessories-neoforge-1.1.0-beta.54%2B1.21.1.jar",
+                     "sha256":  "cbecac21acbaf323349afa263b22cda67c3e836f928f6cf3f951ba460c196d15",
+                     "sizeBytes":  1086553
+                 },
+                 {
+                     "fileName":  "almost_perfect_legendary_ivs-neoforge-1.21.1-1.0.4.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/almost_perfect_legendary_ivs-neoforge-1.21.1-1.0.4.jar",
+                     "sha256":  "e9358ba9f7c0c5f164a162d297af033e66254d0c3b762e70f5fb5ed046a5b7cf",
+                     "sizeBytes":  14376
+                 },
+                 {
+                     "fileName":  "aowneo-1.21.1-1.0.0.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/aowneo-1.21.1-1.0.0.jar",
+                     "sha256":  "383f5d8ccc4b5c50f42a4d55f41e32648f28f79d253fc7b40fdafb258da254eb",
+                     "sizeBytes":  2814
+                 },
+                 {
+                     "fileName":  "appleskin-neoforge-mc1.21-3.0.9.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/appleskin-neoforge-mc1.21-3.0.9.jar",
+                     "sha256":  "38b48dd6231341c9f964ce6e42c57ec866c6cc8f72bec938390a59bafb3922df",
+                     "sizeBytes":  75804
+                 },
+                 {
+                     "fileName":  "arc_quest_pokemon_style-neoforge1.21.1-1.0.2.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/arc_quest_pokemon_style-neoforge1.21.1-1.0.2.jar",
+                     "sha256":  "87486264e1fec348356d938d8a42740583469b849a85d3a00978e2d85caacdd2",
+                     "sizeBytes":  289227
+                 },
+                 {
+                     "fileName":  "arc_quest-neoforge1.21.1-1.0.20.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/arc_quest-neoforge1.21.1-1.0.20.jar",
+                     "sha256":  "927d43e8f66a6d1280c104e1dd310eb600d01c7a0668799e1ea5f3e10addbb06",
+                     "sizeBytes":  6796000
+                 },
+                 {
                      "fileName":  "architectury-13.0.12-neoforge.jar",
                      "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/architectury-13.0.12-neoforge.jar",
                      "sha256":  "aa558d884c9d35399bf5471e042d6be30c32e4a1cf0a5d06a4480ad49dba3ac0",
                      "sizeBytes":  584731
                  },
                  {
-                     "fileName":  "ftb-library-neoforge-2101.1.41.jar",
-                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/ftb-library-neoforge-2101.1.41.jar",
-                     "sha256":  "c77728d73d363f50736c0e1ef071fd32f9743883e9352684737f352fcc042a7a",
-                     "sizeBytes":  1709635
+                     "fileName":  "armourersworkshop-forge-1.21.1-3.4.0-beta.3.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/armourersworkshop-forge-1.21.1-3.4.0-beta.3.jar",
+                     "sha256":  "bcab80b24e08bb2b1e9c6e60b922a5bba48b4c1d77ae0e375a6b733c1f16ce12",
+                     "sizeBytes":  6525367
                  },
                  {
-                     "fileName":  "ftb-ultimine-neoforge-2101.1.16.jar",
-                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/ftb-ultimine-neoforge-2101.1.16.jar",
-                     "sha256":  "efb0a8cd90f09fa7b6681d85ef700106643fd195247bd89708370167d464aef4",
-                     "sizeBytes":  183251
+                     "fileName":  "artifacts-neoforge-13.2.5.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/artifacts-neoforge-13.2.5.jar",
+                     "sha256":  "e36a929420a0a616abdb28f5bbbdb866a426aa3bb78d1b39bc1183927c101ce6",
+                     "sizeBytes":  1086922
                  },
                  {
-                     "fileName":  "ironchest-1.21-neoforge-16.0.7.jar",
-                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/ironchest-1.21-neoforge-16.0.7.jar",
-                     "sha256":  "dae66a38a33c2adac6ca0b7a4fbf4b365ba37a6a1f7a10961028617965c1fcaf",
-                     "sizeBytes":  305975
+                     "fileName":  "asymmetricbattles-neoforge-1.5.5-1.21.1.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/asymmetricbattles-neoforge-1.5.5-1.21.1.jar",
+                     "sha256":  "9a369734efb8cb1326ea9ca3ddfbca7a5134cc1415ac341a86f9fe07be3d42c7",
+                     "sizeBytes":  1421375
                  },
                  {
-                     "fileName":  "ironfurnaces-neoforge-1.21.1-4.3.2.jar",
-                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/ironfurnaces-neoforge-1.21.1-4.3.2.jar",
-                     "sha256":  "97c0d7c323fda4aa852fdce69bf1250a40323bb9d34ef6c87790e07334d1c2de",
-                     "sizeBytes":  576866
+                     "fileName":  "athena-neoforge-1.21.1-4.0.6.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/athena-neoforge-1.21.1-4.0.6.jar",
+                     "sha256":  "43699885bbce3343916d4c5c4940cf0e3f9f6f02fdeb46e8655e121b42282ec5",
+                     "sizeBytes":  99944
+                 },
+                 {
+                     "fileName":  "ATM-x-MSD-v5.0.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/ATM-x-MSD-v5.0.jar",
+                     "sha256":  "e8a06739e188aa517ccb8d86f4d5e41a0816a7244d5c17bfcb7c948232b0b42f",
+                     "sizeBytes":  7745957
+                 },
+                 {
+                     "fileName":  "badgebox-neoforge-1.3.0.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/badgebox-neoforge-1.3.0.jar",
+                     "sha256":  "c694df22e2caa99892a0e3836f85d3e504f69a787cb0a7772297a4c92449903d",
+                     "sizeBytes":  75733
+                 },
+                 {
+                     "fileName":  "balm-neoforge-1.21.1-21.0.67.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/balm-neoforge-1.21.1-21.0.67.jar",
+                     "sha256":  "eaae887582a67a02f55a970ec2d7353f1886a99924ed6144aa4d898266606c34",
+                     "sizeBytes":  786010
+                 },
+                 {
+                     "fileName":  "beltborne_lanterns-1.2.7-neoforge-1.21.1.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/beltborne_lanterns-1.2.7-neoforge-1.21.1.jar",
+                     "sha256":  "0bab68d8bf308e5b119f1c2a7c262c1a67e0dd43affe9138ffd0c2a715d858b7",
+                     "sizeBytes":  145764
+                 },
+                 {
+                     "fileName":  "berrypouch-neoforge-1.21.1-0.6.2-beta.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/berrypouch-neoforge-1.21.1-0.6.2-beta.jar",
+                     "sha256":  "c6161a919efd89f8dfdebdd6d16daad70b739db2b84520575b2e07779f15186a",
+                     "sizeBytes":  287383
+                 },
+                 {
+                     "fileName":  "better_climbing-neoforge-4.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/better_climbing-neoforge-4.jar",
+                     "sha256":  "5b3467bab819272eebea599410e940736d302f18332097e9a2d34193b4189b80",
+                     "sizeBytes":  7127
+                 },
+                 {
+                     "fileName":  "better_structure_block-neoforge1.21.1-2.1.0.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/better_structure_block-neoforge1.21.1-2.1.0.jar",
+                     "sha256":  "f1bad130ca97b3bbc1e29e309b06477d752b8dd6de2fd9521422a955f6a41efc",
+                     "sizeBytes":  12619
+                 },
+                 {
+                     "fileName":  "better_trident_model-neoforge1.21.1-1.2.0.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/better_trident_model-neoforge1.21.1-1.2.0.jar",
+                     "sha256":  "91ad2ec0fe1c4ca948b38a8a69b901e0b43e7eb103d05e27c5f3abcba1bf92a4",
+                     "sizeBytes":  890762
+                 },
+                 {
+                     "fileName":  "bettercampfirepot-neoforge-1.21.1-1.8.1.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/bettercampfirepot-neoforge-1.21.1-1.8.1.jar",
+                     "sha256":  "8e76e83b7a6df3ec46e2e3f48e35448ccd95377261a33acfe052d4c21e4e9825",
+                     "sizeBytes":  507285
+                 },
+                 {
+                     "fileName":  "beyonddimensions-1.21.1-neoforge-0.7.30.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/beyonddimensions-1.21.1-neoforge-0.7.30.jar",
+                     "sha256":  "8832414c035521fb69d62983c0918e2b77b7beb5005954f4f94dac2c837f85b1",
+                     "sizeBytes":  3550119
+                 },
+                 {
+                     "fileName":  "BiomesOPlenty-neoforge-1.21.1-21.1.0.14.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/BiomesOPlenty-neoforge-1.21.1-21.1.0.14.jar",
+                     "sha256":  "99e4edeacfd7c9b0992144988df4f190dcb7955a7cc1e7323715505b3579bc9b",
+                     "sizeBytes":  22338157
+                 },
+                 {
+                     "fileName":  "biomespy-neoforge-1.21.1-1.3.3.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/biomespy-neoforge-1.21.1-1.3.3.jar",
+                     "sha256":  "2207ccff37f0631ebfaf692cf5aed9304835298c34df31c39b8558fd8c568acb",
+                     "sizeBytes":  38566
+                 },
+                 {
+                     "fileName":  "bl_accessories_layer-1.2.3-neoforge-1.21.1.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/bl_accessories_layer-1.2.3-neoforge-1.21.1.jar",
+                     "sha256":  "5f62fc575c70f8fb63a5e68d479dcc3a3f3f071870d4832c02708358202e0107",
+                     "sizeBytes":  57119
+                 },
+                 {
+                     "fileName":  "bookshelf-neoforge-1.21.1-21.1.81.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/bookshelf-neoforge-1.21.1-21.1.81.jar",
+                     "sha256":  "19e88d40da2b6a114c2b808f7fb469d96e66a5379df0a8a43fcb7834498b3e76",
+                     "sizeBytes":  328813
+                 },
+                 {
+                     "fileName":  "botanypots-neoforge-1.21.1-21.1.44.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/botanypots-neoforge-1.21.1-21.1.44.jar",
+                     "sha256":  "45b23ac195511f724f62ab5f0c2d7a1c2c2403ff324a7403a1142e28a7d65edd",
+                     "sizeBytes":  1068816
+                 },
+                 {
+                     "fileName":  "caelus-neoforge-7.0.1+1.21.1.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/caelus-neoforge-7.0.1%2B1.21.1.jar",
+                     "sha256":  "432a645557f29de159d9edde2fd109f8e3b32ff30895b4fede04ee5f1a1a682f",
+                     "sizeBytes":  50235
+                 },
+                 {
+                     "fileName":  "catalogue-neoforge-1.21.1-1.11.2.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/catalogue-neoforge-1.21.1-1.11.2.jar",
+                     "sha256":  "b3c958772c61354fccf04b52264f2e398c8bf9a28d192d675bf82359b647ef43",
+                     "sizeBytes":  302750
+                 },
+                 {
+                     "fileName":  "chipped-neoforge-1.21.1-4.0.2.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/chipped-neoforge-1.21.1-4.0.2.jar",
+                     "sha256":  "18ac6fd6b30db4922ccc6ee8bea5b113f69587505b7529834f37ace506427291",
+                     "sizeBytes":  15020578
+                 },
+                 {
+                     "fileName":  "chloride-NEOFORGE-mc1.21.1-v1.8.1.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/chloride-NEOFORGE-mc1.21.1-v1.8.1.jar",
+                     "sha256":  "d0b0a80a241078f917afb96e53821d7c70c38faebaca9adee0c86a9a8cb482c1",
+                     "sizeBytes":  527889
+                 },
+                 {
+                     "fileName":  "clearwater-neoforge-1.21-3.0.0.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/clearwater-neoforge-1.21-3.0.0.jar",
+                     "sha256":  "87ca3090125b3c007543c19884d60e5c32982b582086f3ce9291cf73d27e0a06",
+                     "sizeBytes":  22674
+                 },
+                 {
+                     "fileName":  "cloth-config-15.0.140-neoforge.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/cloth-config-15.0.140-neoforge.jar",
+                     "sha256":  "65e722e0d98431a07c45f8bdd8d529a217cc8c175fde1740248bd5c1b4f3c0d4",
+                     "sizeBytes":  1163890
+                 },
+                 {
+                     "fileName":  "CobbleBadges-neoforge-4.0.0+Beta-1+1.21.1.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/CobbleBadges-neoforge-4.0.0%2BBeta-1%2B1.21.1.jar",
+                     "sha256":  "eb2c4746c41b4ee6b42d56948027eb8d74dcd36bb293d12002e57a5febf2d18f",
+                     "sizeBytes":  849419
+                 },
+                 {
+                     "fileName":  "cobblebash_screen-1.0.4.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/cobblebash_screen-1.0.4.jar",
+                     "sha256":  "720fdbaf4360eb7dc7de37c0210a7c0f5e52d33694514e0c0ac3cf42496156c3",
+                     "sizeBytes":  52374
+                 },
+                 {
+                     "fileName":  "cobblebash-0.2.1.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/cobblebash-0.2.1.jar",
+                     "sha256":  "9a1e36b53f5f6ae602cccf796f5dbbb9e04074116008197a5498c3f97b30d205",
+                     "sizeBytes":  2433282
+                 },
+                 {
+                     "fileName":  "cobbledex-rei-emi-jei-neoforge-2.32.18.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/cobbledex-rei-emi-jei-neoforge-2.32.18.jar",
+                     "sha256":  "14e2c8ad4ad6b4e27110cbf1300a4fefd782b923df02ca5ef81e7ffd67867a1b",
+                     "sizeBytes":  8972841
+                 },
+                 {
+                     "fileName":  "CobbleDollars-neoforge-2.0.0+Beta-6.1+1.21.1.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/CobbleDollars-neoforge-2.0.0%2BBeta-6.1%2B1.21.1.jar",
+                     "sha256":  "423e28b49846cc40b2bc5ee2d526d66fadc74dfeb170d1c80fdc71b4f23f97f2",
+                     "sizeBytes":  504569
+                 },
+                 {
+                     "fileName":  "cobbledollars-villagers-overhaul-rca-neoforge-0.5.0.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/cobbledollars-villagers-overhaul-rca-neoforge-0.5.0.jar",
+                     "sha256":  "256830ce8064fd9a081047b4b4dba2c938eaeb544312d5854b8835291b05a41f",
+                     "sizeBytes":  445279
+                 },
+                 {
+                     "fileName":  "CobbleFurnies-neoforge-1.2.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/CobbleFurnies-neoforge-1.2.jar",
+                     "sha256":  "82894965d01bfb00fb6109ac275622a157d415ef0957d41fd6478b6d64ce34f8",
+                     "sizeBytes":  2343464
+                 },
+                 {
+                     "fileName":  "cobbleloots-neoforge-2.3.0.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/cobbleloots-neoforge-2.3.0.jar",
+                     "sha256":  "dd3e0686bda13e78cc30225f49290cf9b2e4b42e90943e03ce618f95e631684d",
+                     "sizeBytes":  270038
+                 },
+                 {
+                     "fileName":  "cobblemon_battle_tower-neoforge-1.11.24.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/cobblemon_battle_tower-neoforge-1.11.24.jar",
+                     "sha256":  "bfa979903a452ee5096d5721c3ef450e6f32303d91844b0db7aa4d88919fbb00",
+                     "sizeBytes":  52075585
+                 },
+                 {
+                     "fileName":  "cobblemon_dreamweaving_prism_ball-neoforge1.21.1-1.0.4.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/cobblemon_dreamweaving_prism_ball-neoforge1.21.1-1.0.4.jar",
+                     "sha256":  "f3d082ae964337a5b527a26cb22dcd5f7788ddc07e099aed761fdfa02a8e9353",
+                     "sizeBytes":  96378
+                 },
+                 {
+                     "fileName":  "cobblemon_incubator-neoforge-1.1.1.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/cobblemon_incubator-neoforge-1.1.1.jar",
+                     "sha256":  "b62720ece16d19ed53361c3f8baa82293d73c7519a3c6c6c0d3ebb10411f69d4",
+                     "sizeBytes":  418913
+                 },
+                 {
+                     "fileName":  "cobblemon_move_filter-1.0.0.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/cobblemon_move_filter-1.0.0.jar",
+                     "sha256":  "bcf4dd4088f51784cb3960fbae938ab4b8ef11e457c4002ee358551fe0128cf1",
+                     "sizeBytes":  30131
+                 },
+                 {
+                     "fileName":  "cobblemon_party_extras-neoforge-1.8.15.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/cobblemon_party_extras-neoforge-1.8.15.jar",
+                     "sha256":  "d72b7014a1fd2d25052ce5a341106b28f44da2acae403c832b34d4555fc62aaa",
+                     "sizeBytes":  397021
+                 },
+                 {
+                     "fileName":  "cobblemon_pots-neoforge-1.1.0-1.21.1.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/cobblemon_pots-neoforge-1.1.0-1.21.1.jar",
+                     "sha256":  "eb076ec310b230ce25886240b04a5d671b41ac85eb15a8c023ede0b800e06d98",
+                     "sizeBytes":  490144
+                 },
+                 {
+                     "fileName":  "cobblemon_smartphone-neoforge-2.5.0.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/cobblemon_smartphone-neoforge-2.5.0.jar",
+                     "sha256":  "9762169157569fb7441e2dd69f6cd3d1ab6593eb8ce3d35262828e78a4b599a1",
+                     "sizeBytes":  3906005
+                 },
+                 {
+                     "fileName":  "cobblemon-additions-4.3.0.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/cobblemon-additions-4.3.0.jar",
+                     "sha256":  "333916c2d2a646937942e1b4fa9e7eaf0f7f546dc3dc0def90c90b2fff3632b3",
+                     "sizeBytes":  3198962
+                 },
+                 {
+                     "fileName":  "cobblemonautobattle-1.4.3-neoforge.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/cobblemonautobattle-1.4.3-neoforge.jar",
+                     "sha256":  "f2876c4a10e03b3ef94478e71067f03bbbf57d91dc529225f57af46268033f0e",
+                     "sizeBytes":  79039
+                 },
+                 {
+                     "fileName":  "cobblemon-battle-extras-neoforge-1.13.47.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/cobblemon-battle-extras-neoforge-1.13.47.jar",
+                     "sha256":  "58d33c73c9b8bdf6701679c2d5212a3b3b73b3254162efdcae2721df77263d7d",
+                     "sizeBytes":  1656193
+                 },
+                 {
+                     "fileName":  "cobblemoncinematics-neoforge1.21.1-1.5.2.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/cobblemoncinematics-neoforge1.21.1-1.5.2.jar",
+                     "sha256":  "632299ffcf115ea7c5a9ed9c018ca255fe4df526927aa41c54b6eb0608faf58a",
+                     "sizeBytes":  695996
+                 },
+                 {
+                     "fileName":  "cobblemonexpall-neoforge-0.0.2.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/cobblemonexpall-neoforge-0.0.2.jar",
+                     "sha256":  "ee2de89a6912600a3b4ec0572456685e731623846378de47fbfa4b2c74cf8112",
+                     "sizeBytes":  55467
+                 },
+                 {
+                     "fileName":  "cobblemon-hug-neoforge-1.1.0.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/cobblemon-hug-neoforge-1.1.0.jar",
+                     "sha256":  "1e983d08823056874658ce86a78bce93fef6f1431ed297c206dd7cd639c338fe",
+                     "sizeBytes":  243332
+                 },
+                 {
+                     "fileName":  "cobblemonintegrations-neoforge-1.21.1-1.1.8.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/cobblemonintegrations-neoforge-1.21.1-1.1.8.jar",
+                     "sha256":  "9eb0ffcec70700c07f86c174e0bed516076b95b2a5fdaf404941cba46301523a",
+                     "sizeBytes":  378608
+                 },
+                 {
+                     "fileName":  "cobblemonminigames-neoforge-4.4.0-cobblemon1.8.0.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/cobblemonminigames-neoforge-4.4.0-cobblemon1.8.0.jar",
+                     "sha256":  "f5bf5e3baa39aef9ed57bebb4e0e8e5e73f0fa19ea9491f4023c96e40c75727d",
+                     "sizeBytes":  8066298
+                 },
+                 {
+                     "fileName":  "Cobblemon-neoforge-1.8.4+1.21.1.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/Cobblemon-neoforge-1.8.4%2B1.21.1.jar",
+                     "sha256":  "89306baca7b4332fc4dcc448507b45ca0133254c70f77990a63c500ed9a7b863",
+                     "sizeBytes":  141635727
+                 },
+                 {
+                     "fileName":  "cobblemonpcplus-neoforge-1.3.0+1.21.1.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/cobblemonpcplus-neoforge-1.3.0%2B1.21.1.jar",
+                     "sha256":  "bd0afa6753de08d7066528d9cd73606f7afa86102dd9f64edf96c44b7beaa2ee",
+                     "sizeBytes":  605024
+                 },
+                 {
+                     "fileName":  "cobblemon-picnic-neoforge-5.0.0.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/cobblemon-picnic-neoforge-5.0.0.jar",
+                     "sha256":  "f9e10cc33d1965796582b246dd205535ae085d6b266727f67a52b5d7af7e9872",
+                     "sizeBytes":  1239917
+                 },
+                 {
+                     "fileName":  "cobblemon-quick-item-switcher-1.2.0.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/cobblemon-quick-item-switcher-1.2.0.jar",
+                     "sha256":  "0ff698f8fb9a0792705608d2a563164d906b7f3a261e9d4d023d429b833bc026",
+                     "sizeBytes":  88362
+                 },
+                 {
+                     "fileName":  "cobblemonraiddens-neoforge-0.14.6-1.21.1.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/cobblemonraiddens-neoforge-0.14.6-1.21.1.jar",
+                     "sha256":  "cd73519b79ec1ef73189a89717ed3036d1fd5de2445f3f63fff4dacf26822470",
+                     "sizeBytes":  3011221
+                 },
+                 {
+                     "fileName":  "CobblemonSizeVariationNeoforge-1.4.0+1.7.0.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/CobblemonSizeVariationNeoforge-1.4.0%2B1.7.0.jar",
+                     "sha256":  "90e605a1ef5b2792cb890086a9b2831a65e713d8565bdbe23990baf6876bc348",
+                     "sizeBytes":  96112
+                 },
+                 {
+                     "fileName":  "CobblemonTrialsEdition-neoforge-3.0.1.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/CobblemonTrialsEdition-neoforge-3.0.1.jar",
+                     "sha256":  "4bf3b5f50860e515c11e563871422ee20ab2ec4b014389903e4091f1df73f82d",
+                     "sizeBytes":  540262
+                 },
+                 {
+                     "fileName":  "cobblenav-neoforge-2.4.3.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/cobblenav-neoforge-2.4.3.jar",
+                     "sha256":  "03d347757df9d14ad21eff70607f88d72f0d7a37e8404b8f7cf9d02b313c03ef",
+                     "sizeBytes":  1192691
+                 },
+                 {
+                     "fileName":  "CobbleRods-neoforge-1.1.0-1.21.1.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/CobbleRods-neoforge-1.1.0-1.21.1.jar",
+                     "sha256":  "93cff13d6fbd5a487ccaeba4e005870dcfe3c72719a5d51ce44f16bb3a7b6080",
+                     "sizeBytes":  29085
+                 },
+                 {
+                     "fileName":  "cobblesafari-neoforge-1.21.1-0.4.1.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/cobblesafari-neoforge-1.21.1-0.4.1.jar",
+                     "sha256":  "85ec88bf7b836bc92ff0ec581ed39577c256c431279649152c148c1480de6723",
+                     "sizeBytes":  73671476
+                 },
+                 {
+                     "fileName":  "cobbleworkers-neoforge-2.0.7-1.8.3.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/cobbleworkers-neoforge-2.0.7-1.8.3.jar",
+                     "sha256":  "de4486f0c1a1764beb582ff2c706b3c4d3b1f49deb7e562adacfe1e7f1fb33fa",
+                     "sizeBytes":  304129
+                 },
+                 {
+                     "fileName":  "configured-neoforge-1.21.1-2.6.3.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/configured-neoforge-1.21.1-2.6.3.jar",
+                     "sha256":  "421ffd2604b5487cbdb284d1eb5d1cb8a7d28f3ff84d5b4bda25e0a579282a15",
+                     "sizeBytes":  428793
+                 },
+                 {
+                     "fileName":  "connector-2.0.0-beta.17+1.21.1-full.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/connector-2.0.0-beta.17%2B1.21.1-full.jar",
+                     "sha256":  "5a4ad10e57b8b1690832d9b77fc488fbe5e7cf41ac5a90d9f569bd78fbea25be",
+                     "sizeBytes":  4573244
+                 },
+                 {
+                     "fileName":  "constantmusic-1.1.5-neoforge-1.21.1.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/constantmusic-1.1.5-neoforge-1.21.1.jar",
+                     "sha256":  "3065d8aafcddf9e7ea34f6bc5e7fc6a0ce9d70fbbfd76230aaca44dbd3634c3a",
+                     "sizeBytes":  937936
+                 },
+                 {
+                     "fileName":  "Controlling-neoforge-1.21.1-19.0.7.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/Controlling-neoforge-1.21.1-19.0.7.jar",
+                     "sha256":  "369bbadd4b389884dcbe84f3d9fb0133167af9bc9b37d6912f44d35c9bb62aef",
+                     "sizeBytes":  77540
+                 },
+                 {
+                     "fileName":  "Cosmetic-Forms.v1.5.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/Cosmetic-Forms.v1.5.jar",
+                     "sha256":  "eb871837a6332bd6c77b453cb6a9bb3d820735cd54024e575cc84d04db0c6ff5",
+                     "sizeBytes":  210072
+                 },
+                 {
+                     "fileName":  "create-1.21.1-6.0.10.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/create-1.21.1-6.0.10.jar",
+                     "sha256":  "ef87fe5709f1ba1f5b8bb20a2925b5afb4669e178fd6d8bf10c167759eefe37a",
+                     "sizeBytes":  19123767
+                 },
+                 {
+                     "fileName":  "cristellib-neoforge-1.21.1-3.1.7.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/cristellib-neoforge-1.21.1-3.1.7.jar",
+                     "sha256":  "11e05dbc97bd3fe1790bd6361747240e314c1dbf40b590ea20cc691dc8396c38",
+                     "sizeBytes":  583525
+                 },
+                 {
+                     "fileName":  "cupboard-1.21.1-4.2.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/cupboard-1.21.1-4.2.jar",
+                     "sha256":  "5162922647fe07c7b9f446870915b57ddd0ae9dcf56b243611130fea30f2f77a",
+                     "sizeBytes":  30517
+                 },
+                 {
+                     "fileName":  "curios-neoforge-9.6.1-1.21.1.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/curios-neoforge-9.6.1-1.21.1.jar",
+                     "sha256":  "84188457b9ef22e74113f1856fca7ffeb1195445627bfdf976f2e3006f0f3f5b",
+                     "sizeBytes":  411934
+                 },
+                 {
+                     "fileName":  "defaultoptions-neoforge-1.21.1-21.1.8.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/defaultoptions-neoforge-1.21.1-21.1.8.jar",
+                     "sha256":  "d12790dc1f0857778d282c00ad5be56882ac6fce44769c1f012be09b5604874a",
+                     "sizeBytes":  105507
+                 },
+                 {
+                     "fileName":  "DesignerRaid-neoforge-4.0.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/DesignerRaid-neoforge-4.0.jar",
+                     "sha256":  "26bae31e0fe8be6ec11177673ec7d83787a5b63890d755fc5bd277612743ed16",
+                     "sizeBytes":  10580
+                 },
+                 {
+                     "fileName":  "dtmd-neoforge1.21.1-1.0.0.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/dtmd-neoforge1.21.1-1.0.0.jar",
+                     "sha256":  "c8802d819f5d3d93d72b338cf2a182563fb9f2a57adebbef0fedd7069c2a5f4a",
+                     "sizeBytes":  9717
+                 },
+                 {
+                     "fileName":  "EasyEmeraldTools-NeoForge-1.21.1-1.6.33.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/EasyEmeraldTools-NeoForge-1.21.1-1.6.33.jar",
+                     "sha256":  "a1e399c8e2fb6a4300cca74c1179afd56ba8cad5654e030846042bbd431f1e9d",
+                     "sizeBytes":  351098
+                 },
+                 {
+                     "fileName":  "EnchantingInfuser-v21.1.4-1.21.1-NeoForge.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/EnchantingInfuser-v21.1.4-1.21.1-NeoForge.jar",
+                     "sha256":  "8f0d315de1e404e5760297b862ab13f1d0f16246f9e6ce1db612ac332c4a2089",
+                     "sizeBytes":  200056
+                 },
+                 {
+                     "fileName":  "enchdesc-neoforge-1.21.1-21.1.11.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/enchdesc-neoforge-1.21.1-21.1.11.jar",
+                     "sha256":  "868d3eab3305d96dd3ecf510d18a7aa7444e2aea168695cf4aff23a96bec975f",
+                     "sizeBytes":  82648
+                 },
+                 {
+                     "fileName":  "entity_model_features-3.3.12-1.21-neoforge.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/entity_model_features-3.3.12-1.21-neoforge.jar",
+                     "sha256":  "3ba0bf7b487660920d12cc0ff6cb5de1763f024a080fe0cd7d64e1c8e0f7f190",
+                     "sizeBytes":  656382
+                 },
+                 {
+                     "fileName":  "entity_texture_features-7.2.7-1.21-neoforge.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/entity_texture_features-7.2.7-1.21-neoforge.jar",
+                     "sha256":  "6e4b1870d59ef6e337961c12a93760b05900e1e51c97def7953a4c5a551153ee",
+                     "sizeBytes":  811876
+                 },
+                 {
+                     "fileName":  "entityculling-neoforge-1.12.2-mc1.21.1.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/entityculling-neoforge-1.12.2-mc1.21.1.jar",
+                     "sha256":  "9b4cf7678e8d3e5ee6a2110ca56d5be247c89bce28269804723f2c16c4c2f914",
+                     "sizeBytes":  1524256
+                 },
+                 {
+                     "fileName":  "EuphoriaPatcher-1.11.2-r5.10-neoforge.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/EuphoriaPatcher-1.11.2-r5.10-neoforge.jar",
+                     "sha256":  "59a543081b180d4d5da54a30bdeb9aea39ff9394ff6a93918104f73aeecd9cab",
+                     "sizeBytes":  5331451
+                 },
+                 {
+                     "fileName":  "Explorer.s.Compass.Enhance-1.21.1-neoforge-2.0.1.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/Explorer.s.Compass.Enhance-1.21.1-neoforge-2.0.1.jar",
+                     "sha256":  "1f644bff9c28fc4d6140f8efa379ffb78193842e0a6af00e3a29da388d8a8b82",
+                     "sizeBytes":  807269
+                 },
+                 {
+                     "fileName":  "ezactions-neoforge-1.21.1-2.0.3.5.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/ezactions-neoforge-1.21.1-2.0.3.5.jar",
+                     "sha256":  "82d9c555180298970c1bf011e785c5cff006feb6e54e675b5b0ba5ca5a983017",
+                     "sizeBytes":  498920
+                 },
+                 {
+                     "fileName":  "fabric-language-kotlin-1.13.12+kotlin.2.4.0.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/fabric-language-kotlin-1.13.12%2Bkotlin.2.4.0.jar",
+                     "sha256":  "36c5dd8b728e3470d2882ae63119b93a20500fc0ea6f5c945c12bf65b5ab1832",
+                     "sizeBytes":  8076848
+                 },
+                 {
+                     "fileName":  "fast_tpa-neoforge1.21.1-1.3.0.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/fast_tpa-neoforge1.21.1-1.3.0.jar",
+                     "sha256":  "ff926a8fbfb64285480479417adcbf5e28d9f7710280b582de1c49ce66f0cdc7",
+                     "sizeBytes":  27724
+                 },
+                 {
+                     "fileName":  "Female-Gender-Mod-neoforge-1.21-3.2.2.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/Female-Gender-Mod-neoforge-1.21-3.2.2.jar",
+                     "sha256":  "3e5660b4c6734261f267d9ad6650496438befd0d4c04a5677db4ad16a63d9825",
+                     "sizeBytes":  835948
+                 },
+                 {
+                     "fileName":  "ferritecore-7.0.3-neoforge.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/ferritecore-7.0.3-neoforge.jar",
+                     "sha256":  "d87ea28262715ebff45b8a82d493e6b468e7a4521bc021df5d88302196d030a8",
+                     "sizeBytes":  121559
+                 },
+                 {
+                     "fileName":  "fightorflight-neoforge-0.11.3.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/fightorflight-neoforge-0.11.3.jar",
+                     "sha256":  "095aa9ae69af5590f203d2dd770df1069140afd9572749f8dc5bbbd31e253052",
+                     "sizeBytes":  1485205
+                 },
+                 {
+                     "fileName":  "followme-2.2.1.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/followme-2.2.1.jar",
+                     "sha256":  "2acb8b40633df13583a601ffa70adc40b912b5b7a8ae160e71ad62b0d37881ed",
+                     "sizeBytes":  538143
+                 },
+                 {
+                     "fileName":  "forgified-fabric-api-0.116.15+2.3.6+1.21.1.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/forgified-fabric-api-0.116.15%2B2.3.6%2B1.21.1.jar",
+                     "sha256":  "8504d7ceedb7b537ab4b028c17a673e6d428298cc7fc6c330ba843b128361a8c",
+                     "sizeBytes":  5613208
+                 },
+                 {
+                     "fileName":  "framework-neoforge-1.21.1-0.13.11.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/framework-neoforge-1.21.1-0.13.11.jar",
+                     "sha256":  "429ea90a162d7c25c1463ee60979e4d7b1ddb525d9384a3a2a2f45d70bda03f5",
+                     "sizeBytes":  387334
+                 },
+                 {
+                     "fileName":  "fsweep-neoforge-1.21.1-1.5.0.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/fsweep-neoforge-1.21.1-1.5.0.jar",
+                     "sha256":  "199cefcfaf4386860cd1085ffed1ca1a1548cd1cd8c700fb85eb246b5661bc28",
+                     "sizeBytes":  119134
+                 },
+                 {
+                     "fileName":  "ftb-essentials-neoforge-2101.1.10.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/ftb-essentials-neoforge-2101.1.10.jar",
+                     "sha256":  "a61de1b883ec9d6d652276f453e8e60b18bd315fef8c62f21d6545260d526587",
+                     "sizeBytes":  217288
+                 },
+                 {
+                     "fileName":  "ftb-library-neoforge-2101.1.40.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/ftb-library-neoforge-2101.1.40.jar",
+                     "sha256":  "d97d8ae91b5049406f1bac5634ecbceafe7ff0f00e850047792deef4aec05d50",
+                     "sizeBytes":  1643436
+                 },
+                 {
+                     "fileName":  "ftb-ultimine-neoforge-2101.1.15.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/ftb-ultimine-neoforge-2101.1.15.jar",
+                     "sha256":  "1393a85ceb6e4794450d5f06043e3a033278e31b86de8e03950d8b87604b2213",
+                     "sizeBytes":  177109
+                 },
+                 {
+                     "fileName":  "geckolib-neoforge-1.21.1-4.9.5.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/geckolib-neoforge-1.21.1-4.9.5.jar",
+                     "sha256":  "a2d5340c5977a5fbfc74df12f6b43f9ed8f13960310b38863b87836775e3a6ca",
+                     "sizeBytes":  638963
+                 },
+                 {
+                     "fileName":  "GlitchCore-neoforge-1.21.1-2.1.0.2.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/GlitchCore-neoforge-1.21.1-2.1.0.2.jar",
+                     "sha256":  "d9ea421e7449a35cf3adc41c9f740156342b7b17a08b1be843660608af7b60f9",
+                     "sizeBytes":  90717
+                 },
+                 {
+                     "fileName":  "gpumemleakfix-1.21-1.8.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/gpumemleakfix-1.21-1.8.jar",
+                     "sha256":  "4bd0682e26b8d4ba78442ce8d969fc7fa3cac2c21fc600de34a54b2ff7814931",
+                     "sizeBytes":  6574
+                 },
+                 {
+                     "fileName":  "Highlighter-1.21-neoforge-1.1.11.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/Highlighter-1.21-neoforge-1.1.11.jar",
+                     "sha256":  "cc9480a383a8f9bcf2c6c3bfc913aa7e3b1b9ad1062c5180c4d0d281000c9f8b",
+                     "sizeBytes":  30417
+                 },
+                 {
+                     "fileName":  "horizoncobblemonitems-2.1.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/horizoncobblemonitems-2.1.jar",
+                     "sha256":  "3dc243fd816249a415ba9a4f6ca85aa46cd4ddb0ef506185d74d0e0c662706b1",
+                     "sizeBytes":  258883
+                 },
+                 {
+                     "fileName":  "hoverboards-neoforge-1.21.1-1.0.0.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/hoverboards-neoforge-1.21.1-1.0.0.jar",
+                     "sha256":  "32a7fa6b86cdfbdd8453c01a3144420c76ccdc3b2b086a4eb0c5d934a3de0aa2",
+                     "sizeBytes":  300814
+                 },
+                 {
+                     "fileName":  "Iceberg-1.21.1-neoforge-1.3.2.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/Iceberg-1.21.1-neoforge-1.3.2.jar",
+                     "sha256":  "0d620c975619b04110b94a73d5b42d252563ff59c1eae9d21ab2ee7e38460a3c",
+                     "sizeBytes":  213853
+                 },
+                 {
+                     "fileName":  "IMBlocker-5.6.3-neoforge-1.20.6-1.21.8.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/IMBlocker-5.6.3-neoforge-1.20.6-1.21.8.jar",
+                     "sha256":  "21e293262149f7700b910db8278abd7ac98a1c3b71774ba0f421dbc04d0ab87f",
+                     "sizeBytes":  230092
+                 },
+                 {
+                     "fileName":  "iris-neoforge-1.8.14-beta.1+mc1.21.1.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/iris-neoforge-1.8.14-beta.1%2Bmc1.21.1.jar",
+                     "sha256":  "60d5f8bf52f25e9986440f4a4270a6bd986d9cff994510e1108ac1547063b314",
+                     "sizeBytes":  2540723
+                 },
+                 {
+                     "fileName":  "ItemBorders-1.21-neoforge-1.2.5.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/ItemBorders-1.21-neoforge-1.2.5.jar",
+                     "sha256":  "6ad3a4f3ea1c56fb8600db9cbdbe2de9c50b217f9981de134b44aab216da83b9",
+                     "sizeBytes":  23511
+                 },
+                 {
+                     "fileName":  "Jade-1.21.1-NeoForge-15.10.6.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/Jade-1.21.1-NeoForge-15.10.6.jar",
+                     "sha256":  "276f1f65a20d04f536989c4f311949d770b52c440c23c2b904a08860f3c93810",
+                     "sizeBytes":  726853
+                 },
+                 {
+                     "fileName":  "jearchaeology-1.21.1-1.2.0.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/jearchaeology-1.21.1-1.2.0.jar",
+                     "sha256":  "36628748bfdd145f764d0bf7af16e1d8b336a09b31e801ec68954dc39a20f7bf",
+                     "sizeBytes":  53509
+                 },
+                 {
+                     "fileName":  "jecharacters-1.21.1-neoforge-4.5.30.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/jecharacters-1.21.1-neoforge-4.5.30.jar",
+                     "sha256":  "1b8e41c97fe4bc3b569475c2adb1351a38547e25bfda322a6ab80e44efd992e1",
+                     "sizeBytes":  255428
+                 },
+                 {
+                     "fileName":  "jeed-1.21-2.3.6-neoforge.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/jeed-1.21-2.3.6-neoforge.jar",
+                     "sha256":  "5b31eaada6fd284455243897f9e6a679a760986b53c34afe1d8b48d3a53a3293",
+                     "sizeBytes":  166848
                  },
                  {
                      "fileName":  "jei-1.21.1-neoforge-19.76.1.484.jar",
@@ -43,10 +715,94 @@
                      "sizeBytes":  7104181
                  },
                  {
-                     "fileName":  "journeymap-neoforge-1.21.1-6.0.11.jar",
-                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/journeymap-neoforge-1.21.1-6.0.11.jar",
-                     "sha256":  "4dcafef3a117c7d6a2580e4f9e774241b6a6ba83ec814b1aac3a52130b669eb2",
-                     "sizeBytes":  4343288
+                     "fileName":  "JustEnoughResources-NeoForge-1.21.1-1.6.0.66.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/JustEnoughResources-NeoForge-1.21.1-1.6.0.66.jar",
+                     "sha256":  "229f2f446668b8ac96c9b27fde4679261181f97a61277f910b6479cc9690f7d2",
+                     "sizeBytes":  301921
+                 },
+                 {
+                     "fileName":  "kotlinforforge-5.13.0-all.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/kotlinforforge-5.13.0-all.jar",
+                     "sha256":  "1aa52c3e992d8ee4d1b9e9bdb0c62bf7ad03845195136d63f312ade6f30809de",
+                     "sizeBytes":  7364729
+                 },
+                 {
+                     "fileName":  "krypton_fnp-neoforge-1.21.1-0.2.28.1-1.21.1.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/krypton_fnp-neoforge-1.21.1-0.2.28.1-1.21.1.jar",
+                     "sha256":  "05ebe849611daafe533fc57ed9b5156edfa9157ced04d38a7860b1e2075984b9",
+                     "sizeBytes":  1015871
+                 },
+                 {
+                     "fileName":  "lambdynamiclights-4.8.11+1.21.1.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/lambdynamiclights-4.8.11%2B1.21.1.jar",
+                     "sha256":  "913b0358b1031828f1e060ea0ee361232dc2a1c82464f488a0a920739ce7c763",
+                     "sizeBytes":  2023375
+                 },
+                 {
+                     "fileName":  "lang_amend-1.0.0-mc1.21.1-neoforge.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/lang_amend-1.0.0-mc1.21.1-neoforge.jar",
+                     "sha256":  "da20e61f512d64e3187ee9d7f91e4b414e74a7c87de38c93685a81a0ce0ec4a6",
+                     "sizeBytes":  7726
+                 },
+                 {
+                     "fileName":  "lanserverproperties-1.13.2-neoforge.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/lanserverproperties-1.13.2-neoforge.jar",
+                     "sha256":  "7a0a065c7412116d8202d48ed05a475e6ac096cff798c99948f17b7140afdb10",
+                     "sizeBytes":  44799
+                 },
+                 {
+                     "fileName":  "LeavesBeGone-v21.1.1-1.21.1-NeoForge.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/LeavesBeGone-v21.1.1-1.21.1-NeoForge.jar",
+                     "sha256":  "ea85ad07672f7c2199c28fe58a80c354ef2f2c60bfb0315e3730c344068526e0",
+                     "sizeBytes":  55937
+                 },
+                 {
+                     "fileName":  "legendarymonuments-neoforge-1.21.1-8.2-Keep-Fighting.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/legendarymonuments-neoforge-1.21.1-8.2-Keep-Fighting.jar",
+                     "sha256":  "d9ae1ff40ebabed946864cc111983a44b0294a2fae0d340e3d1e9aeb3ae17777",
+                     "sizeBytes":  16917865
+                 },
+                 {
+                     "fileName":  "lithium-neoforge-0.15.4+mc1.21.1.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/lithium-neoforge-0.15.4%2Bmc1.21.1.jar",
+                     "sha256":  "488f33216030c1cb0baa33e59de3d657d08d5795a6c2080c8c8bbbc133fc8757",
+                     "sizeBytes":  774220
+                 },
+                 {
+                     "fileName":  "lithostitched-1.8.1-neoforge-21.1.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/lithostitched-1.8.1-neoforge-21.1.jar",
+                     "sha256":  "e0da669fa5facc61a09b9b7bae21b322993de1fcd1eb05787adffb7309598cca",
+                     "sizeBytes":  1023751
+                 },
+                 {
+                     "fileName":  "lootintegrations_tlc-1.2.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/lootintegrations_tlc-1.2.jar",
+                     "sha256":  "d5199ef1817f1bf437ada93aaadaf001cd737e9b6d11c67eac4ea8901b44d4b0",
+                     "sizeBytes":  5167
+                 },
+                 {
+                     "fileName":  "lootintegrations_vanilla-1.8.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/lootintegrations_vanilla-1.8.jar",
+                     "sha256":  "610660b2be110fbcd27ee246660bda4154589c40daddf3b2033d57b889e9455e",
+                     "sizeBytes":  6305
+                 },
+                 {
+                     "fileName":  "lootintegrations_yungs-1.6.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/lootintegrations_yungs-1.6.jar",
+                     "sha256":  "15e0b2b1a6e538e2e4f14c1fa9fd272e3ea45d74b0e95d50d3f707a7cef9b9be",
+                     "sizeBytes":  5991
+                 },
+                 {
+                     "fileName":  "lootintegrations-1.21.1-4.9.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/lootintegrations-1.21.1-4.9.jar",
+                     "sha256":  "1414d44d0406c0b68861f76a7e4b36809bd1ee46643ca7d3e98b28170da01d89",
+                     "sizeBytes":  38186
+                 },
+                 {
+                     "fileName":  "lootrmon-neoforge-1.21.1-0.0.0.3.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/lootrmon-neoforge-1.21.1-0.0.0.3.jar",
+                     "sha256":  "0c6e0d361e60f57e8300802ebfeea98ab3a326d1f0873b918414916970aeb52c",
+                     "sizeBytes":  43426
                  },
                  {
                      "fileName":  "lootr-neoforge-1.21.1-1.11.38.127.jar",
@@ -55,10 +811,70 @@
                      "sizeBytes":  1075929
                  },
                  {
-                     "fileName":  "mezz_config-1.21.1-neoforge-0.7.4-standalone.jar",
-                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/mezz_config-1.21.1-neoforge-0.7.4-standalone.jar",
-                     "sha256":  "3c687ff594a02ea9b3231168e5c388ea1c4a382c7fd4bcfaee292281b30331c8",
-                     "sizeBytes":  347845
+                     "fileName":  "lost_lore-neoforge-3.2.0.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/lost_lore-neoforge-3.2.0.jar",
+                     "sha256":  "882e2631765b0eadca7f55c8596b10aaa245859ab1ff1557fed9c8c0738e254d",
+                     "sizeBytes":  5203652
+                 },
+                 {
+                     "fileName":  "MaxRepel-neoforge-1.3.1.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/MaxRepel-neoforge-1.3.1.jar",
+                     "sha256":  "1865973cdc11f3d0c8560acf69d67a477bf5586e9c1982dc85dd2f9f22d6d653",
+                     "sizeBytes":  78460
+                 },
+                 {
+                     "fileName":  "mega_showdown-neoforge-1.4-1.8.4-1.21.1-release.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/mega_showdown-neoforge-1.4-1.8.4-1.21.1-release.jar",
+                     "sha256":  "9b1f4d01ee657891181dd38e13735c9a81387393fae0b13a451b7768176d87fc",
+                     "sizeBytes":  20325766
+                 },
+                 {
+                     "fileName":  "mezz_config-1.21.1-neoforge-0.7.1-standalone.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/mezz_config-1.21.1-neoforge-0.7.1-standalone.jar",
+                     "sha256":  "c42510938584eda0aae134003e367d745fd32ceac1836221cecac4cbc7bfa3a1",
+                     "sizeBytes":  347249
+                 },
+                 {
+                     "fileName":  "mine_chat-1.2.4-NeoForge-1.21.1.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/mine_chat-1.2.4-NeoForge-1.21.1.jar",
+                     "sha256":  "b54412e1543c030c639b836cc02ce5f7413bf8fecb19ca8b2ac31b6dd1278378",
+                     "sizeBytes":  7218236
+                 },
+                 {
+                     "fileName":  "modernfix-neoforge-5.28.0-mc1.21.1.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/modernfix-neoforge-5.28.0-mc1.21.1.jar",
+                     "sha256":  "a2a6c96a5b56a1ab329a6dab1b1ae84eb73942df394201bb53f3904b061d153a",
+                     "sizeBytes":  643128
+                 },
+                 {
+                     "fileName":  "ModernUI-NeoForge-1.21.1-3.13.0.1-universal.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/ModernUI-NeoForge-1.21.1-3.13.0.1-universal.jar",
+                     "sha256":  "258623778012daad6fdd8793add3324b970df62a07c477697c43fe85deef1db6",
+                     "sizeBytes":  25228113
+                 },
+                 {
+                     "fileName":  "moonlight-1.21.1-3.8.5-neoforge.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/moonlight-1.21.1-3.8.5-neoforge.jar",
+                     "sha256":  "dbba1d1a3af835356c8504dee2adc2fc18d1141fbd0c93dfe08c0951e21a48e0",
+                     "sizeBytes":  2332727
+                 },
+                 {
+                     "fileName":  "MoreCobblemonTweaks-neoforge-1.3.6.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/MoreCobblemonTweaks-neoforge-1.3.6.jar",
+                     "sha256":  "21354f8f9fa4d23229f69de6d0ef06adb31c80eba714a88dc75a87f3d87a6f85",
+                     "sizeBytes":  139177
+                 },
+                 {
+                     "fileName":  "MouseTweaks-neoforge-mc1.21-2.26.1.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/MouseTweaks-neoforge-mc1.21-2.26.1.jar",
+                     "sha256":  "68e6f4201c5de97b77929a7215c9552495696ca6a3bf3ae4eacc34e135f6cc8b",
+                     "sizeBytes":  73938
+                 },
+                 {
+                     "fileName":  "mowziesmobs-1.21.1-1.8.2.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/mowziesmobs-1.21.1-1.8.2.jar",
+                     "sha256":  "b8e7e39fb6430326de7fbb193db56588ee8bd04d0054527924fe588f37131e4f",
+                     "sizeBytes":  36042925
                  },
                  {
                      "fileName":  "NaturesCompass-1.21.1-3.4.0-neoforge.jar",
@@ -67,16 +883,346 @@
                      "sizeBytes":  224657
                  },
                  {
-                     "fileName":  "Pixelmon-1.21.1-9.4.4-universal.jar",
-                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/Pixelmon-1.21.1-9.4.4-universal.jar",
-                     "sha256":  "eef6d22c06b4f274b4fd77ca748ff668d8f29de07fa7bae73fd0634993533707",
-                     "sizeBytes":  401010754
+                     "fileName":  "nerb-neoforge-0.6.2-1.21.1.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/nerb-neoforge-0.6.2-1.21.1.jar",
+                     "sha256":  "a6bd317321332928a0e2eb011c039f1b492debda1f04fa9e25411476133a7408",
+                     "sizeBytes":  49982
                  },
                  {
-                     "fileName":  "worldedit-mod-7.3.8.jar",
-                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/worldedit-mod-7.3.8.jar",
-                     "sha256":  "5e7752c97876d87411e3760bcc573cc431f43c453722e6959fa7fe54db1b01ca",
-                     "sizeBytes":  6222854
+                     "fileName":  "OctoLib-NEOFORGE-0.6.3.3-1.21.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/OctoLib-NEOFORGE-0.6.3.3-1.21.jar",
+                     "sha256":  "4fce90ffca127c9a591d487e82abbb0752cc0030caf60d7150100e8ba69325f9",
+                     "sizeBytes":  546125
+                 },
+                 {
+                     "fileName":  "overlapless-1.21.1-1.5.0.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/overlapless-1.21.1-1.5.0.jar",
+                     "sha256":  "61c2cd3d30a4efb2edd550066dfa5c96434faeace3006be834205d3ff0474b28",
+                     "sizeBytes":  17771
+                 },
+                 {
+                     "fileName":  "owo-lib-neoforge-0.12.15.6-beta.1+1.21.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/owo-lib-neoforge-0.12.15.6-beta.1%2B1.21.jar",
+                     "sha256":  "5fc306ad3d42e1dc26812f2df856e7c232376405caab6af4f5aaffe89cd2b256",
+                     "sizeBytes":  1223197
+                 },
+                 {
+                     "fileName":  "packetfixer-3.3.1-1.20.5-1.21.X-merged.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/packetfixer-3.3.1-1.20.5-1.21.X-merged.jar",
+                     "sha256":  "2979a8a3f44e5d5df4f9f6315d18c220f3debf736bb8a2c2740acdfb13bd820f",
+                     "sizeBytes":  46623
+                 },
+                 {
+                     "fileName":  "pasturelootnf-1.0.0-1.21.1.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/pasturelootnf-1.0.0-1.21.1.jar",
+                     "sha256":  "47a5158847ff7e498fb19016565fa936f997b759c7365f11254d80417afd0344",
+                     "sizeBytes":  33276
+                 },
+                 {
+                     "fileName":  "Patchouli-1.21.1-93-NEOFORGE.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/Patchouli-1.21.1-93-NEOFORGE.jar",
+                     "sha256":  "959af52ed6640c316c3a8469203420be4aeea11ad6603890ba83bf48f5d9f993",
+                     "sizeBytes":  646777
+                 },
+                 {
+                     "fileName":  "PlayerAnimationLibNeoforge-1.1.6+mc.1.21.1.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/PlayerAnimationLibNeoforge-1.1.6%2Bmc.1.21.1.jar",
+                     "sha256":  "e41ee06000fc95444a482018ec24b3f1e79eb111ca6b8ca119e61ceabf9136c5",
+                     "sizeBytes":  1156673
+                 },
+                 {
+                     "fileName":  "pokebelt-0.1.6.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/pokebelt-0.1.6.jar",
+                     "sha256":  "5b0e5b33013d6a0f8f0092a281f5d104aa5ed9c36af9765f12211d4332f4c2ef",
+                     "sizeBytes":  1200549
+                 },
+                 {
+                     "fileName":  "pokeverie-1.2.3.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/pokeverie-1.2.3.jar",
+                     "sha256":  "8cf3f79b2b57bc58659d29e64b5aa88bb65c627532eba3db055101eeae97bf7e",
+                     "sizeBytes":  68379813
+                 },
+                 {
+                     "fileName":  "preloading_dlc-1.0.5.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/preloading_dlc-1.0.5.jar",
+                     "sha256":  "a526c550d54e0e19a9d6f79d9f6510551c293f1b9943315478a6808c35d31417",
+                     "sizeBytes":  3071786
+                 },
+                 {
+                     "fileName":  "preloading-tricks-3.8.0.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/preloading-tricks-3.8.0.jar",
+                     "sha256":  "87c7452fc61a855dd4e5a2d1464c0162ced52c497c591b4c3f4573447eb1dd11",
+                     "sizeBytes":  1761502
+                 },
+                 {
+                     "fileName":  "prickle-neoforge-1.21.1-21.1.11.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/prickle-neoforge-1.21.1-21.1.11.jar",
+                     "sha256":  "ccf46c442ed3c7fe41ad056f0940560829ec4dd88360985dfacd78f4614eb167",
+                     "sizeBytes":  84812
+                 },
+                 {
+                     "fileName":  "Prism-1.21.1-neoforge-1.0.11.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/Prism-1.21.1-neoforge-1.0.11.jar",
+                     "sha256":  "b6a1e585416c48d7d9fa53fc12c67122ad1f3a6965202b51d4e2c643ffca61c2",
+                     "sizeBytes":  62031
+                 },
+                 {
+                     "fileName":  "puzzleslib-v21.1.66-mc1.21.1+neoforge.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/puzzleslib-v21.1.66-mc1.21.1%2Bneoforge.jar",
+                     "sha256":  "cb02de7e1d4a133746ec7b43a64eddc2cb621122cdc49e134a15272f456c31f2",
+                     "sizeBytes":  1451120
+                 },
+                 {
+                     "fileName":  "Quark-4.1-489.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/Quark-4.1-489.jar",
+                     "sha256":  "bd7e38bc3ea20b9643b93868bfd1b0dac7673974e7f698395a6183a9c8af651b",
+                     "sizeBytes":  13836984
+                 },
+                 {
+                     "fileName":  "rctapi-neoforge-1.21.1-0.16.2-beta.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/rctapi-neoforge-1.21.1-0.16.2-beta.jar",
+                     "sha256":  "379936e383c4cfdac9ce8533c06561b1dee1240a6b9a847e9fd8e45c91552fe0",
+                     "sizeBytes":  268819
+                 },
+                 {
+                     "fileName":  "rctmod-neoforge-1.21.1-0.19.2-beta.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/rctmod-neoforge-1.21.1-0.19.2-beta.jar",
+                     "sha256":  "b1f1b4d5fea114ce22ff2a8a458da685a913e009e03161525178ff8197d12f9f",
+                     "sizeBytes":  7587320
+                 },
+                 {
+                     "fileName":  "resourcefulconfig-neoforge-1.21-3.0.11.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/resourcefulconfig-neoforge-1.21-3.0.11.jar",
+                     "sha256":  "25b4f3502d25c535004acd4a9420272fff01d2f1e2df352239fec93fdab005d4",
+                     "sizeBytes":  341009
+                 },
+                 {
+                     "fileName":  "resourcefullib-neoforge-1.21-3.0.12.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/resourcefullib-neoforge-1.21-3.0.12.jar",
+                     "sha256":  "5e36f2c69de008dc5795f730c84ab767688f15c810944b585485349a0c911261",
+                     "sizeBytes":  484332
+                 },
+                 {
+                     "fileName":  "ScalableLux-neoforge-0.3.0-alpha.0.8-all.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/ScalableLux-neoforge-0.3.0-alpha.0.8-all.jar",
+                     "sha256":  "f2bbe8646a6b813e9af10a9a381550e71412c7df2ea9dbcdfd77bc66c669a92a",
+                     "sizeBytes":  197423
+                 },
+                 {
+                     "fileName":  "Searchables-neoforge-1.21.1-1.0.2.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/Searchables-neoforge-1.21.1-1.0.2.jar",
+                     "sha256":  "ca193f0c69033d8f709f9e073a7c1ef4ea46714e5c2f94eb23ace12781c6aa68",
+                     "sizeBytes":  77326
+                 },
+                 {
+                     "fileName":  "smsn-neoforge-1.4.5-1.21.1.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/smsn-neoforge-1.4.5-1.21.1.jar",
+                     "sha256":  "7e8b550baafe3546390b83a251ff777451f9a28678e2e9bbb6ca2bcb594a9200",
+                     "sizeBytes":  118569
+                 },
+                 {
+                     "fileName":  "sodium-neoforge-0.8.13+mc1.21.1.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/sodium-neoforge-0.8.13%2Bmc1.21.1.jar",
+                     "sha256":  "575d187b15328d7bddd8a9b1bee64333c22c14735f5780ec49eac0cd5503c08d",
+                     "sizeBytes":  1292934
+                 },
+                 {
+                     "fileName":  "SoulHome-Mod-1.21.1-21.1.172-b14.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/SoulHome-Mod-1.21.1-21.1.172-b14.jar",
+                     "sha256":  "114add87438ae87b6cdf80d50077ac8540467069335452a39da8293442d1e033",
+                     "sizeBytes":  186746
+                 },
+                 {
+                     "fileName":  "spark-1.10.124-neoforge.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/spark-1.10.124-neoforge.jar",
+                     "sha256":  "647e8a81afbe414dba1df4ba15fd06c5d32d4cb544e68828405e8e074c2e16db",
+                     "sizeBytes":  3642581
+                 },
+                 {
+                     "fileName":  "Sparkweave-NeoForge-0.510.0.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/Sparkweave-NeoForge-0.510.0.jar",
+                     "sha256":  "a19fafd9d5480e4a55d2c1d933d8355232d62353c396ed2b0c270f0051a12474",
+                     "sizeBytes":  258538
+                 },
+                 {
+                     "fileName":  "structure_rewind_watch-neoforge1.21.1-1.1.0.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/structure_rewind_watch-neoforge1.21.1-1.1.0.jar",
+                     "sha256":  "0f06b4fd175a3963481a656e6a46133dc973c30db7e695fd6565c3f1d6a5be06",
+                     "sizeBytes":  710437
+                 },
+                 {
+                     "fileName":  "supplementaries-1.21.1-4.1.4-neoforge.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/supplementaries-1.21.1-4.1.4-neoforge.jar",
+                     "sha256":  "04bf0c80070fdcafd4dfc2f8a259d32ec7abc7c31b7667e00d01d67e77d5c7f0",
+                     "sizeBytes":  13944698
+                 },
+                 {
+                     "fileName":  "t_and_t-fabric-neoforge-1.13.11.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/t_and_t-fabric-neoforge-1.13.11.jar",
+                     "sha256":  "270fc0d1c99e54bc15f43d64bdaac60a90cb896efc357af624988e677136440f",
+                     "sizeBytes":  3553006
+                 },
+                 {
+                     "fileName":  "TaxFreeLevels-1.4.27-neoforge-1.21.1.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/TaxFreeLevels-1.4.27-neoforge-1.21.1.jar",
+                     "sha256":  "32b4f09bf0f10b0bb1440895bd54d63de83a12eed5af040d2ea27968443313cd",
+                     "sizeBytes":  39924
+                 },
+                 {
+                     "fileName":  "tcrmodfilter-1.1.0.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/tcrmodfilter-1.1.0.jar",
+                     "sha256":  "fb3215aa1d151bd64aa917e91ceea95d544fef90e4ddf622ad0f3badd0805496",
+                     "sizeBytes":  7474
+                 },
+                 {
+                     "fileName":  "TerraBlender-neoforge-1.21.1-4.1.0.8.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/TerraBlender-neoforge-1.21.1-4.1.0.8.jar",
+                     "sha256":  "edb34c388fe17ea88d0a7fd11174bbf8ae8f28a4c8ce886f1bf9a5cf0ebc36b8",
+                     "sizeBytes":  120364
+                 },
+                 {
+                     "fileName":  "tiab-neoforge-6.5.4.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/tiab-neoforge-6.5.4.jar",
+                     "sha256":  "0beb4ff1d81facfe9039e8d657a75836d1e8c13c137c90b491cc07e763f26325",
+                     "sizeBytes":  77755
+                 },
+                 {
+                     "fileName":  "tlc-neoforge-1.21.1-2.1.0.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/tlc-neoforge-1.21.1-2.1.0.jar",
+                     "sha256":  "a14397c847899e7567c2810434a911be4b1e5cb89c51a6bd91fb6f30735e2996",
+                     "sizeBytes":  551284
+                 },
+                 {
+                     "fileName":  "TravelersTitles-1.21.1-NeoForge-5.1.3.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/TravelersTitles-1.21.1-NeoForge-5.1.3.jar",
+                     "sha256":  "f7d6811b58a432e4d7f0e80bfcc48210f7a8da251d1c3e528a73c26d0f2a56ed",
+                     "sizeBytes":  235345
+                 },
+                 {
+                     "fileName":  "tumblestonelegends-neoforge-0.1.1-beta.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/tumblestonelegends-neoforge-0.1.1-beta.jar",
+                     "sha256":  "c0ecf395fac4a448a7a2963696a7076b104147c3c00ce0b02cfd02ebc791f667",
+                     "sizeBytes":  36263
+                 },
+                 {
+                     "fileName":  "ultimine_cobblemon_harvest-1.0.0.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/ultimine_cobblemon_harvest-1.0.0.jar",
+                     "sha256":  "f19f6087deb9de548cddaf40d7c9187023b5ea24aa96f57266ef88afada17ad3",
+                     "sizeBytes":  4995
+                 },
+                 {
+                     "fileName":  "visual_keybinder-1.21.1-0.1.13-neoforge.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/visual_keybinder-1.21.1-0.1.13-neoforge.jar",
+                     "sha256":  "e6d5e7deb72c16fecb46e49d5fd03949ae58b4a0b34fa1279bd94b36fbf0c167",
+                     "sizeBytes":  353558
+                 },
+                 {
+                     "fileName":  "waystones-neoforge-1.21.1-21.1.47.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/waystones-neoforge-1.21.1-21.1.47.jar",
+                     "sha256":  "1b6afa9fd9ec3e2153001353e6a16e84c8d6c94a17257acc61ff3286c5518353",
+                     "sizeBytes":  1254420
+                 },
+                 {
+                     "fileName":  "wild_battle_api-neoforge-1.1.2.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/wild_battle_api-neoforge-1.1.2.jar",
+                     "sha256":  "f6257d44e3fefafb39a14eaa154468a76f556bee475dff55cde44f79eb748e33",
+                     "sizeBytes":  253890
+                 },
+                 {
+                     "fileName":  "xaerominimap-neoforge-1.21.1-26.6.0.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/xaerominimap-neoforge-1.21.1-26.6.0.jar",
+                     "sha256":  "d3398221b2262abfe2d394b588122e5b3fd2e4d8c4bf66a5fd357352fcf51b2e",
+                     "sizeBytes":  2186351
+                 },
+                 {
+                     "fileName":  "xaeroworldmap-neoforge-1.21.1-1.47.0.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/xaeroworldmap-neoforge-1.21.1-1.47.0.jar",
+                     "sha256":  "6a42b6f01bd96b496e5fcc07d4541bad1a699d9ec8ad58ad40d5dcfe23a7d4c7",
+                     "sizeBytes":  1427078
+                 },
+                 {
+                     "fileName":  "YungsApi-1.21.1-NeoForge-5.1.9.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/YungsApi-1.21.1-NeoForge-5.1.9.jar",
+                     "sha256":  "375e0b2f988ab4f5bde182166c0f0b102377adc8f823660c24ade08b0b3cde56",
+                     "sizeBytes":  413763
+                 },
+                 {
+                     "fileName":  "YungsBetterDesertTemples-1.21.1-NeoForge-4.1.5.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/YungsBetterDesertTemples-1.21.1-NeoForge-4.1.5.jar",
+                     "sha256":  "2c3191ad447092cc7873a06e92f16bd3e2ff9dc31e93268b8893d06dd89e1fd6",
+                     "sizeBytes":  905839
+                 },
+                 {
+                     "fileName":  "YungsBetterDungeons-1.21.1-NeoForge-5.1.4.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/YungsBetterDungeons-1.21.1-NeoForge-5.1.4.jar",
+                     "sha256":  "61816c3b7c9d92c6b44f93dce87ceb0a22827f20285d5d9c4d10d519d734de04",
+                     "sizeBytes":  782160
+                 },
+                 {
+                     "fileName":  "YungsBetterEndIsland-1.21.1-NeoForge-3.1.2.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/YungsBetterEndIsland-1.21.1-NeoForge-3.1.2.jar",
+                     "sha256":  "8005f1ea798d09fc05dad07a21ed1f393a523a718197cdbd37b1ce6d9a17e4a4",
+                     "sizeBytes":  398130
+                 },
+                 {
+                     "fileName":  "YungsBetterJungleTemples-1.21.1-NeoForge-3.1.2.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/YungsBetterJungleTemples-1.21.1-NeoForge-3.1.2.jar",
+                     "sha256":  "a0d57b78c7a1891796f342b1f09c214bc27bedf0a3a894f029dfdb2db9f813d0",
+                     "sizeBytes":  795839
+                 },
+                 {
+                     "fileName":  "YungsBetterMineshafts-1.21.1-NeoForge-5.1.1.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/YungsBetterMineshafts-1.21.1-NeoForge-5.1.1.jar",
+                     "sha256":  "5625930dfb3240820d6e4ecf55fff0c39f70ce782fad117a4d418251184c7be0",
+                     "sizeBytes":  493967
+                 },
+                 {
+                     "fileName":  "YungsBetterNetherFortresses-1.21.1-NeoForge-3.1.5.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/YungsBetterNetherFortresses-1.21.1-NeoForge-3.1.5.jar",
+                     "sha256":  "5450a64a7036237f449496837e08f3e5b3aa1d7974a10df43944172def75d8ff",
+                     "sizeBytes":  609639
+                 },
+                 {
+                     "fileName":  "YungsBetterOceanMonuments-1.21.1-NeoForge-4.1.2.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/YungsBetterOceanMonuments-1.21.1-NeoForge-4.1.2.jar",
+                     "sha256":  "cdcf8fe0e08c75261048d43c6ed4898972d23e096dd04a2524c136f06416ab02",
+                     "sizeBytes":  1025571
+                 },
+                 {
+                     "fileName":  "YungsBetterWitchHuts-1.21.1-NeoForge-4.1.1.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/YungsBetterWitchHuts-1.21.1-NeoForge-4.1.1.jar",
+                     "sha256":  "888b1e6d1ada21982a75abfb4afb040c9bc2cc68777ec5fcd1199b978e3d4f8d",
+                     "sizeBytes":  174789
+                 },
+                 {
+                     "fileName":  "YungsBridges-1.21.1-NeoForge-5.1.1.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/YungsBridges-1.21.1-NeoForge-5.1.1.jar",
+                     "sha256":  "bf93a85422a6b457358c3b56352641a97ec09cc37dec18b2cedcac2bd1ff9bec",
+                     "sizeBytes":  136820
+                 },
+                 {
+                     "fileName":  "YungsExtras-1.21.1-NeoForge-5.1.1.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/YungsExtras-1.21.1-NeoForge-5.1.1.jar",
+                     "sha256":  "0cd26474e514f5dc3114aaf5ec7e049bcd285f0c5db191bb45223193f35df70d",
+                     "sizeBytes":  198183
+                 },
+                 {
+                     "fileName":  "yuushya-1.21.0-neoforge-2.3.0.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/yuushya-1.21.0-neoforge-2.3.0.jar",
+                     "sha256":  "c410c51e1ecdd9d3ff55eb34b84d71da761a8990ec0993a766c9ba40e8c360e8",
+                     "sizeBytes":  28197448
+                 },
+                 {
+                     "fileName":  "zamega-neoforge-1.8.2+1.8.2.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/zamega-neoforge-1.8.2%2B1.8.2.jar",
+                     "sha256":  "f3a572ca4057dbacc1933fdc9e0cdce40543d5b9b299613891cd3d4bebd2ff88",
+                     "sizeBytes":  895899
+                 },
+                 {
+                     "fileName":  "Zeta-1.1-41.jar",
+                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/Zeta-1.1-41.jar",
+                     "sha256":  "b33193ef4fb9ee7a66c45ab9b3d6e0ec2210f7acdd4442122a862ae5d61e3060",
+                     "sizeBytes":  763764
                  }
              ]
 }
