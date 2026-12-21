@@ -535,12 +535,6 @@
                      "sizeBytes":  1524256
                  },
                  {
-                     "fileName":  "EuphoriaPatcher-1.11.2-r5.10-neoforge.jar",
-                     "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/EuphoriaPatcher-1.11.2-r5.10-neoforge.jar",
-                     "sha256":  "59a543081b180d4d5da54a30bdeb9aea39ff9394ff6a93918104f73aeecd9cab",
-                     "sizeBytes":  5331451
-                 },
-                 {
                      "fileName":  "Explorer.s.Compass.Enhance-1.21.1-neoforge-2.0.1.jar",
                      "url":  "https://github.com/Nereszinho/pixelmon-server-mods/releases/download/mods/Explorer.s.Compass.Enhance-1.21.1-neoforge-2.0.1.jar",
                      "sha256":  "1f644bff9c28fc4d6140f8efa379ffb78193842e0a6af00e3a29da388d8a8b82",
